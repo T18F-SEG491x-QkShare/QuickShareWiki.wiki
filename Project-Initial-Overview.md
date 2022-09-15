@@ -62,5 +62,6 @@ The team's goal is to release a mvp as soon as possible. The faster the team can
 
 ## Backend
 ## Frontend
+## QA
 ## Build
 The app will be built into a docker image and uploaded to a scalable EC2 instance with a production database. To start the team will have 1 environment and a seperate production environment will be created when the app is stable.  The app will use github actions to build, test and deploy the backend. The frontend will be deployed using netlify. 
