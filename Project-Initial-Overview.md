@@ -42,5 +42,20 @@ As students, we know that this app would be very useful. Our idea is colored by 
 
 
 # Legal and Social Issues
+## Legal 
 The app does not store much data, except for the data specifically uploaded to it. The system will not need any personally identifiable information. The app will need an option to delete an account and all data related to a person. It will also need to have an option to download all data on an account. 
+
+To process payments the team may need to register a business or have a bank account associated with it. To be setup as a business the team may also need a legal consult to help create a terms of use agreement. 
+
+## Social
+
+The app will have a goal to be carbon neutral. The AWS Customer Carbon Footprint tool can be used to estimate the carbon footprint of our app and offset the footprint with carbon credits as a percentage of revenue. 
+
 # Initial Plans for first release, tool setup etc. 
+
+The team's goal is to release a mvp as soon as possible. The faster the team can ship the app the quicker the team can get feedback and iterate on the initial design.
+
+## Backend
+## Frontend
+## Build
+The app will be built into a docker image and uploaded to a scalable EC2 instance with a production database. Top start the team will have 1 environment and a seperate production environment will be created when the app is stable.  The app will use github actions to build, test and deploy. 
