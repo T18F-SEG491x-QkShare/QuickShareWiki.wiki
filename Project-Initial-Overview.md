@@ -5,6 +5,7 @@
 [Expected and Anticipated Architectue](#expectedanticipated-architecture)  
 [Legal and Social Issues](#legal-and-social-issues)  
 [Initial Plans for first release, tool setup etc.](#initial-plans-for-first-release-tool-setup-etc)  
+[Anticipated Risks](#anticipated-risks)
 
 # Team Members and their Roles
 The person assigned to a "role" will mean that they are responsible for all decisions regarding this part of the codebase. Including frameworks and test methodology. The expectation is that each team member will work on each part of the codebase.
