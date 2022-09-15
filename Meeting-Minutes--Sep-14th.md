@@ -1,4 +1,4 @@
-**Meeting Minutes
+# Meeting Minutes
 
 - Decide on roles and responsibilities
 - Need someone to research the optimal character sets
