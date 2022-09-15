@@ -38,9 +38,12 @@ _Image 1:_ Complicated Google Drive sharing menu
 
 # Anticipated Risks
 
-As students, we know that this app would be very useful. Our idea is colored by our experiences as students. Students may not be the best clients because they don't have a lot of money. If it became popular, our app could still be successful among students but it's a harder path. A pivot towards enterprise after getting established and building a stable revenue is likely. 
+## Current Design is focused on students
 
-To scale and generate profit from this app, marketing will be necessary. It's slightly outside the scope of this app. If the user base cannot be grown, the app will switch to a pay for service model to fully sustain itself after completion. 
+As students, we know that this app would be very useful. Our idea is colored by our experiences as students. Students may not be the best clients because they don't have a lot of money. If it became popular, our app could still be successful among students but it's a harder path. A pivot towards enterprise after getting established and building a stable revenue is likely. Pivoting could be difficult because most enterprise email and messaging software have very good file sharing capabilities. It's possible that this idea only works for students who use free software. 
+
+
+To scale and generate profit from this app, marketing will be necessary. It's slightly outside the scope of this educational project. If the user base cannot be grown, the app will switch to a pay for service model to fully sustain itself after completion. 
 
 
 # Legal and Social Issues
