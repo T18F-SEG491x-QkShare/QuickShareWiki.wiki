@@ -40,6 +40,8 @@ _Image 1:_ Complicated Google Drive sharing menu
 
 As students, we know that this app would be very useful. Our idea is colored by our experiences as students. Students may not be the best clients because they don't have a lot of money. If it became popular, our app could still be successful among students but it's a harder path. A pivot towards enterprise after getting established and building a stable revenue is likely. 
 
+To scale and generate profit from this app, marketing will be necessary. It's slightly outside the scope of this app. If the user base cannot be grown, the app will switch to a pay for service model to fully sustain itself after completion. 
+
 
 # Legal and Social Issues
 ## Legal 
