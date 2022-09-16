@@ -48,7 +48,9 @@ _Image 1:_ Complicated Google Drive sharing menu
 
 ![QuickShare Application Architecture Overview](https://user-images.githubusercontent.com/90533822/190539394-69c9feda-d488-47a8-b840-5ffc161dd81b.PNG)
 
-# Anticipated Risks
+## API Overview
+
+#  Anticipated Risks
 
 ## Current Design is focused on students
 
