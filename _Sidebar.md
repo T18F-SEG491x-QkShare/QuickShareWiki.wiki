@@ -1,0 +1,10 @@
+Table of Contents
+- [Home](Home.md)
+- [Meeting Minutes](Meeting-Minutes.md)
+- [Project Intial Overview](Project-Initial-Overview.md)
+  - [Team Members and their Roles](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#team-members-and-their-roles)
+  - [Objectives](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#objectives)
+  - [Expected/Anticipated Architecture](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#expectedanticipated-architecture)
+  - [Anticipated Risks](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#anticipated-risks)
+  - [Legal and Social Issues](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#legal-and-social-issues)
+  - [Initial Plans for first release, tool setup, etc.](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#initial-plans-for-first-release-tool-setup-etc)

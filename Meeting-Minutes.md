@@ -1,4 +1,4 @@
-## Sep 14th
+## Sep 14th, 2022
 
 - Decide on roles and responsibilities
 - Need someone to research the optimal character sets

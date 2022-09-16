@@ -1,29 +1,30 @@
 # Outline
-##### Table of Contents  
-[Team Members and their Roles](#team-members-and-their-roles)  
-[Objectives](#objectives)  
-[Expected and Anticipated Architectue](#expectedanticipated-architecture)  
-[Anticipated Risks](#anticipated-risks)  
-[Legal and Social Issues](#legal-and-social-issues)  
-[Initial Plans for first release, tool setup etc.](#initial-plans-for-first-release-tool-setup-etc)  
+- [Outline](#outline)
+- [Team Members and their Roles](#team-members-and-their-roles)
+- [Objectives](#objectives)
+- [Expected/Anticipated Architecture](#expectedanticipated-architecture)
+- [Anticipated Risks](#anticipated-risks)
+  - [Current Design is focused on students](#current-design-is-focused-on-students)
+  - [Lifetime after team graduates](#lifetime-after-team-graduates)
+- [Legal and Social Issues](#legal-and-social-issues)
+  - [Legal](#legal)
+  - [Social](#social)
+- [Initial Plans for first release, tool setup etc.](#initial-plans-for-first-release-tool-setup-etc)
+  - [Backend](#backend)
+  - [Frontend](#frontend)
+  - [QA](#qa)
+  - [Build](#build)
 
 # Team Members and their Roles
 The person assigned to a "role" will mean that they are responsible for all decisions regarding this part of the codebase. Including frameworks and test methodology. The expectation is that each team member will work on each part of the codebase.
 
-Project Manager: Jack
-
-Architect: Adam
-
-UI: Carina
-
-Backend: Amine, Adam
-
-Full Stack: Shawn
-
-QA manager: Shawn
-
-
-Build Manager: Jack
+| Name           | Student Number | Email Address       | Role                           |
+| -------------- | -------------- | ------------------- | ------------------------------ |
+| Adam Pcolinsky | 8706331        | apcol036@uottawa.ca | Architect, Backend             |
+| Amine Baba     | 300145121      | ababa026@uottawa.ca | Backend                        |
+| Carina Tam     | 300105372      | ctam079@uottawa.ca  | Frontend                       |
+| Jack Clarke    | 300080674      | jclar162@uottawa.ca | Project Manager, Build Manager |
+| Shawn Pokharel | 300062001      | spokh006@uottawa.ca | Full Stack, QA manager         |
 
 # Objectives
 
@@ -74,8 +75,14 @@ The app will have a goal to be carbon neutral. The AWS Customer Carbon Footprint
 The team's goal is to release a mvp as soon as possible. The faster the team can ship the app the quicker the team can get feedback and iterate on the initial design.
 
 ## Backend
-CRUD operations using Node JS, Express, mongoDB. ./controllers/* has the main logic (methods) of the CRUD operations ./models/* has the DB schemas for each object we will handle in the DB ./routes/* to forward the CRUD operation requested to the corresponding controller method
+The backend of the application will use MongoDB, ExpressJS, and NodeJS. In [the main repository](https://github.com/T18F-SEG491x-QkShare/QuickShareMain), `qkshare/controllers/*` contains the main logic (methods) of the CRUD operations; `qkshare/models/*` contains the DB schemas for the objects that will be handled in the database; and `qkshare/routes/*` contains the files that routes the endpoints to the controllers.
+
 ## Frontend
+The web side of the front end will be developed using ReactJS, and as such, the MERN stack will be used, which is a widely used stack in the industry. It will link to the backend using axios requests, which will then be used to display information on the client side.
+
+After a Minimum Viable Product (MVP) is made with a website, mobile development will be done for iOS and Android. Testing will be done in terms of using cross-platform frameworks such as React Native and Ionic and its launch time.
+
 ## QA
+
 ## Build
 The app will be built into a docker image and uploaded to a scalable EC2 instance with a production database. To start the team will have 1 environment and a seperate production environment will be created when the app is stable.  The app will use github actions to build, test and deploy the backend. The frontend will be deployed using netlify. 
