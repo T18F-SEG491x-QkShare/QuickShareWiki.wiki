@@ -51,7 +51,7 @@ _Image 1:_ Complicated Google Drive sharing menu
 
 ## API Overview
 
-The back-end API will have several endpoints available to facilitate data transfer between the front-end and data layers and to perform the necessary business logic:
+The back-end API will have several endpoints available to facilitate data transfer between the front-end/data layers and to perform the necessary business logic:
 
 List files:
 
