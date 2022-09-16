@@ -51,6 +51,20 @@ _Image 1:_ Complicated Google Drive sharing menu
 
 ## API Overview
 
+The back-end API will have several endpoints available to facilitate data transfer between the front-end and data layers and to perform the necessary business logic:
+
+List files:
+GET - {applicationUrl}/qkshare
+
+Find files:
+POST - {applicationUrl}/qkshare/find
+
+Insert file:
+POST - {applicationUrl}/qkshare/newFile
+
+Remove file:
+POST - {applicationUrl}/qkshare/removeFile
+
 #  Anticipated Risks
 
 ## Current Design is focused on students
