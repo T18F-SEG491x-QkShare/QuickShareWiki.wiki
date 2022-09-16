@@ -74,6 +74,7 @@ The app will have a goal to be carbon neutral. The AWS Customer Carbon Footprint
 The team's goal is to release a mvp as soon as possible. The faster the team can ship the app the quicker the team can get feedback and iterate on the initial design.
 
 ## Backend
+CRUD operations using Node JS, Express, mongoDB. ./controllers/* has the main logic (methods) of the CRUD operations ./models/* has the DB schema ./routes has the routing (you will find all the CRUD operations and the methods associated to each of them in the ./routes/fileRoute.js)
 ## Frontend
 ## QA
 ## Build
