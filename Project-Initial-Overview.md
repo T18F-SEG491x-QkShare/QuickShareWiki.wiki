@@ -81,10 +81,10 @@ The backend of the application will use MongoDB, ExpressJS, and NodeJS. In [the 
 
 ## Frontend
 The web side of the front end will be developed using ReactJS, and as such, the MERN stack will be used, which is a widely used stack in the industry. It will link to the backend using axios requests, which will then be used to display information on the client side.
-
+t t
 After a Minimum Viable Product (MVP) is made with a website, mobile development will be done for iOS and Android. Testing will be done in terms of using cross-platform frameworks such as React Native and Ionic and its launch time.
 
 ## QA
-
+The app will have unit tests for front end and back end. Achieve 100% code coverage for the major files. Mock testing will be used to test apis and validate the functionality without storing redundant information. Selenium will be used to test frontend functionality. Bottom-up testing approach will be used for integration testing. 
 ## Build
 The app will be built into a docker image and uploaded to a scalable EC2 instance with a production database. To start the team will have 1 environment and a seperate production environment will be created when the app is stable.  The app will use github actions to build, test and deploy the backend. The frontend will be deployed using netlify. 
