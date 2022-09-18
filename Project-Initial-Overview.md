@@ -47,6 +47,8 @@ _Image 1:_ Complicated Google Drive sharing menu
 
 # Expected/Anticipated Architecture
 
+The system architecture will follow a three-tiered approach with client, server, and data tiers. The client tier will consist of a react native website, Android application, and iOS application. The server tier will contain the Quick-Share API and frontend PaaS provided by Netlify. In the data layer the MongoDB NoSQL database will be used for storing key-value pairs and user text strings. Amazon S3 will be utilized for user file storage.
+
 ![QuickShare Application Architecture Overview](https://user-images.githubusercontent.com/90533822/190539394-69c9feda-d488-47a8-b840-5ffc161dd81b.PNG)
 
 ## API Overview
