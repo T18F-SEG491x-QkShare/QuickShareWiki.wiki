@@ -1,7 +1,8 @@
 Table of Contents
-- [Home](Home.md)
-- [Meeting Minutes](Meeting-Minutes.md)
-- [Project Intial Overview](Project-Initial-Overview.md)
+- [Home](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki)
+- [Meeting Minutes](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Meeting-Minutes)
+  - [Sep 14th, 2022](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Meeting-Minutes#sep-14th-2022)
+- [Project Intial Overview](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview)
   - [Team Members and their Roles](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#team-members-and-their-roles)
   - [Objectives](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#objectives)
   - [Expected/Anticipated Architecture](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#expectedanticipated-architecture)
