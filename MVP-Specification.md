@@ -11,6 +11,8 @@ This document will specify the requirements and design for our MVP. This version
 - The system shall remove the file and sharing link after 24 hours have passed
 
 ## Architectural Diagram
+Simple monolithic web application with file storage and a database. 
+
 ![](https://user-images.githubusercontent.com/90533822/190539394-69c9feda-d488-47a8-b840-5ffc161dd81b.PNG)
 
 ## UI Mocks
