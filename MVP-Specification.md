@@ -1,6 +1,6 @@
 # MVP Specification
 ## Introduction
-This document will specify the requirements and design for our MVP. This version 1 is the minimum functioning product we can offer for our users.
+This document will specify the requirements and design for our MVP. This version 1 is the minimum functioning product we can offer for our users so that we can gain feedback. 
 
 ## Requirements
 - The system shall only allow authenticated users to use the app
