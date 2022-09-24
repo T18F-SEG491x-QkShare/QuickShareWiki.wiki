@@ -54,6 +54,8 @@ Over 8 months, there will be 5  people working on the app for 12 hours per week.
 # Alternative Route
 What if we made it an extension for dropbox. Instead of reinventing the wheel, we could improve the wheel with a more sharing friendly api. Users could login with dropbox, then we use a folder in their dropbox account to transmit data. We charge only for the sharing UI. Then we could reduce our expenses to 0 except for labor and make the project more sustainable. 
 
+The google drive and dropbox apis are very easy to use. Unfortunately, the school blocks access to the onedrive api so we cannot use it for our backend. 
+
 Dropbox API: https://www.dropbox.com/developers/documentation/http/documentation#file_requests-create
 
 
