@@ -4,7 +4,8 @@
 An idea on this analysis is that the app should be a business. If it cannot generate revenue, then it cannot survive. To make a very rough analysis, I assume that 30% of revenue is operating expenses, 30% should be labor and 30% should be profit. This is an ideal situation, but helps to analyze what the business/app needs to be successful. 30% profit may be idealistic, but it's important to have a strong margin so money is not accidentally lost on this app.  These numbers should be more carefully analyzed in the future depending on the situation. 
 ### server costs
 #### AWS
-Assuming we charge 5$ per month to use our app. We could provide roughly 50 GB of S3 storage. Base storage cost in s3 is 0.023$/GB. For 50 GB the cost would be around 1.15$. So 1.15$ per user. Each upload and download costs 0.005 $. Bandwidth costs are free for upload but download is 0.09/GB. If a user uses the full 50 GB and downloads 50 times, then the cost would be 0.09 * 50 * 50 GB = 225$. This case is very extreme but shows the need for a bandwidth cap on our project. A more realistic use case is where all 50 GB is downloaded 3 times. 
+Assuming we charge 5$ per month to use our app. We could provide roughly 50 GB of S3 storage. Base storage cost in s3 is 0.023$/GB. For 50 GB the cost would be around 1.15$. So 1.15$ per user. Each upload and download costs 0.005 $. Bandwidth costs are free for upload but download is 0.09/GB.  
+If a user uses the full 50 GB and downloads 50 times, then the cost would be 0.09 * 50 * 50 GB = 225$. This case is very extreme but shows the need for a bandwidth cap on our project. A more realistic use case is where all 50 GB is downloaded 3 times. 
 
 0.09 * 50 * 3 = 13.5
 13.5 * 1.5 = 20.25
