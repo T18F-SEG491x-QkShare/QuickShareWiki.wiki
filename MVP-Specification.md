@@ -55,13 +55,13 @@ On a home network, we would need to cap the file size to less than 100 mb. 100 m
 However most files should be much less than a gb. Our main target is the 8-100 mb range of large pdfs or documents. Text could be significantly less.
 
 
-upfront cost = 40$ 2 2tb HDD + 140$ raspberry pi = 180$
-internet = 70$/month internet
-pi cost per month with expected failure date at 7 years = -140/(7*12)
-2 tb hard drive monthly cost with expected failure date at 3 years = 40$ /(3*12)
-Time cost to repair hard drive on failure = 8 hrs * 40$/hour /(3*12) = 8$
-monthly net revenue = -140/(7*12) -(70) + (5  * x) + -(8 * 40 /(3 * 12))
-17 clients to break even, 51 to have small healthy revenue. 
+upfront cost = 40$ 2 2tb HDD + 140$ raspberry pi = 180$  
+internet = 70$/month internet  
+pi cost per month with expected failure date at 7 years = -140/(7*12)  
+2 tb hard drive monthly cost with expected failure date at 3 years = 40$ /(3*12)  
+Time cost to repair hard drive on failure = 8 hrs * 40$/hour /(3*12) = 8$  
+monthly net revenue = -140/(7*12) -(70) + (5  * x) + -(8 * 40 /(3 * 12))  
+17 clients to break even, 51 to have small healthy revenue.   
 
 ### Labor Costs
 
