@@ -29,11 +29,11 @@ Assuming we charge 5$ per month to use our app. We could provide roughly 50 GB o
 
 So we would need to charge a subscription of about 20$ for 50 gb to be profitable.  
 
-x is storage we offer in GB
-1/3 is the percent of revenue that is server cost
-5$ = (0.09GB/$ * x * 10)/1.5
-x = 5$ * 1.5/(0.09GB/$ * 10 uses)
-x = (5$ *1/3 * 1/((0.09$/GB * 10)+0.023$/GB)
-x = 3.6 GB
+x is storage we offer in GB  
+1/3 is the percent of revenue that is server cost  
+5$ = (0.09GB/$ * x * 10)/1.5  
+x = 5$ * 1.5/(0.09GB/$ * 10 uses)  
+x = (5$ *1/3 * 1/((0.09$/GB * 10)+0.023$/GB)  
+x = 3.6 GB  
 
 If we want a simple payment system, we could offer 4 gb and 10 downloads for 5$ per month. This analysis assumes we want to use S3 for storage, it could be cheaper to use another platform. GCP is much more expensive for our use case as it charges 0.11$/GB for network usage. Linode seems much cheaper as it doesn't seem to charge for network costs, more research is required.
