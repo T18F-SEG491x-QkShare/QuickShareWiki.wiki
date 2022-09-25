@@ -9,3 +9,5 @@ Table of Contents
   - [Anticipated Risks](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#anticipated-risks)
   - [Legal and Social Issues](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#legal-and-social-issues)
   - [Initial Plans for first release, tool setup, etc.](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#initial-plans-for-first-release-tool-setup-etc)
+- [MVP Specification](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/MVP-Specification)
+- [Feasibility Analysis](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Feasibility-Analysis)
