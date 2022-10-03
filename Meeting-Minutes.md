@@ -42,3 +42,38 @@ Start doing Sprints
 - ask about funding
 - Jack will arrange meetings with clients
 - Jack will make a rough road map
+
+## Oct 2nd, 2022
+Round Table
+
+Amine:
+
+- Added API to accept all filetypes
+- Set up database to accept files and wiped database
+
+Adam:
+
+- Authentication Part login and logout button auth0
+- google SSO
+- Get auth working with auth0 and jwt fullstack
+
+Carina:
+
+- Make a login page? kinda done already
+- UI Mockup, and notes
+
+Jack:
+
+- Added S3 Musker plugin
+- Build tweaks
+- eslint and prettier for backend
+- Talk about meeting
+- Send emails to clients
+
+Sean:
+
+- Worked on Auth0 With adam
+- Looked into JEST
+- Learn more jest and start writing tests
+
+
