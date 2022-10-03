@@ -89,6 +89,7 @@ Sean:
 
 #### DevOps
 - Jack will get the backend to run without errors on aws 
+- Write a guide for setting up aws dev environment
 
 #### UI
 - Carina: Upload file box workflow
