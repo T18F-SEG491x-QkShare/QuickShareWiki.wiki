@@ -3,6 +3,7 @@ Table of Contents
 - [Meeting Minutes](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Meeting-Minutes)
   - [Sep 14th, 2022](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Meeting-Minutes#sep-14th-2022)
   - [Sep 25th, 2022](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Meeting-Minutes#sep-25th-2022)
+  - [Oct 2nd, 2022](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Meeting-Minutes#oct-2nd-2022)
 - [Project Intial Overview](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview)
   - [Team Members and their Roles](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#team-members-and-their-roles)
   - [Objectives](https://github.com/T18F-SEG491x-QkShare/QuickShareWiki/wiki/Project-Initial-Overview#objectives)
