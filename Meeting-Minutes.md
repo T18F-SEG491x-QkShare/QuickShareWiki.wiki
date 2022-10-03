@@ -94,13 +94,16 @@ Sean:
 - Carina: Upload file box workflow
 
 #### Backend
+(Sean and Amine)
 - Set up testing framework
 - Start writing tests
 
 #### testing
+(Sean)
 - look into e2e, cypress
 
 #### Clients
+(Jack)
 - Provide emails to professor
 - Start talking to clients
 
