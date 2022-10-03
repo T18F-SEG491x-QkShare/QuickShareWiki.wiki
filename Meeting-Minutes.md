@@ -44,7 +44,8 @@ Start doing Sprints
 - Jack will make a rough road map
 
 ## Oct 2nd, 2022
-Round Table
+
+### Round Table
 
 Amine:
 
@@ -75,5 +76,34 @@ Sean:
 - Worked on Auth0 With adam
 - Looked into JEST
 - Learn more jest and start writing tests
+
+### Estimates
+
+- Finish MVP by end of october
+- Start iterating Agile style
+
+### This Week
+
+#### Research
+- Adam will make a form to determine what the best code generator would be
+
+#### DevOps
+- Jack will get the backend to run without errors on aws 
+
+#### UI
+- Carina: Upload file box workflow
+
+#### Backend
+- Set up testing framework
+- Start writing tests
+
+#### testing
+- look into e2e, cypress
+
+#### Clients
+- Provide emails to professor
+- Start talking to clients
+
+
 
 
