@@ -1,1 +1,20 @@
-Welcome to the QuickShareWiki wiki!
+## Welcome to the QuickShareWiki wiki!
+
+---
+
+## Table of Contents
+- [[Home]]
+- [[Meeting Minutes | Meeting-Minutes]]
+  - [[Sep 14th, 2022 | Sep14-Meeting ]]
+  - [[Sep 25th, 2022 | Sep25-Meeting ]]
+  - [[Oct 2nd, 2022 | Oct2-Meeting ]]
+  - [[Oct 10th, 2022 | Oct10-Meeting ]]
+- [[Project Intial Overview | Project-Initial-Overview]]
+  - [[Team Members and their Roles | Project-Initial-Overview#team-members-and-their-roles]]
+  - [[Objectives | Project-Initial-Overview#objectives]]
+  - [[Expected/Anticipated Architecture | Project-Initial-Overview#expectedanticipated-architecture]]
+  - [[Anticipated Risks | Project-Initial-Overview#anticipated-risks]]
+  - [[Legal and Social Issues | Project-Initial-Overview#legal-and-social-issues]]
+  - [[Initial Plans for first release, tool setup, etc. | Project-Initial-Overview#initial-plans-for-first-release-tool-setup-etc]]
+- [[MVP Specification | MVP-Specification]]
+- [[Feasibility Analysis | Feasibility-Analysis]]
