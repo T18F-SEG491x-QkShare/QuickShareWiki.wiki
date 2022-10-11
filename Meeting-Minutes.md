@@ -114,8 +114,8 @@ Start doing Sprints
   - Organize client meeting
   - Work on aws express routing bug
 - Amine
- - Setup jest
- - Wrote backend unit tests for all endpoints
+  - Setup jest
+  - Wrote backend unit tests for all endpoints
 ## To Do
 
 ### This Week
