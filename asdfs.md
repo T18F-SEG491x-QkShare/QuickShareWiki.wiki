@@ -1,2 +1,0 @@
-- Image quality uploading and downloading
-- Ease of use being able to go in and upload a file
