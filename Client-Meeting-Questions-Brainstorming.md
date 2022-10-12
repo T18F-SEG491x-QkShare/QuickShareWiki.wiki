@@ -1,0 +1,8 @@
+- On what platform do you plan to use this?
+- What type of files do you plan to send? 
+- How long should a share be available? 
+- How often could you see yourself using QuickShare?
+- What would make file sharing more convenient for you
+- Would protection of your files be important?
+- Can you take a look at our mocks? What do you think about them? 
+- Can you fill out our survey? 
