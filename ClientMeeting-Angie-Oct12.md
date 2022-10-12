@@ -1,0 +1,57 @@
+**Notes from meeting w/ Angie on Oct 12:**
+
+- can you see yourself using it
+    - yes
+    - will use to share google docs
+    - professional sharing to make sharing documents a lot easier
+    - share products (amazon links)
+    - shorter links
+    - google docs → shared link → shorten link?
+    - uploading files and you share that works too
+- integration with google drive
+- clarifying question from angie
+    - research paper link → downloads on computer
+    - sending research articles, textbooks, etc
+    - interesting idea
+- text upload useful?
+    - she finds it useful because you can send parts of a report instead of keeping it in a chat
+    - send part of a webpage as a share
+- how would you see yourself using it
+    - types of files she imagines sharing
+        - research based + project based files
+        - sharing documents and information
+- how long would you want these files to be saved for
+    - min a week/day
+- working on a few projects right now
+    - circuit avatar project to help with remote learning
+    - programming of heated sidewalk
+- how often would you use it
+    - at least 3 times a day
+    - sends a lot of files to people
+- first impressions of mock + idea?
+    - like the idea of when you login → immediately upload file → you get a link
+    - the less people have to find the place to upload, the easier it will be to use
+- size of documents she’s sending?
+    - 1-4 pages
+    - small documents
+- sort of messaging services she uses
+    - just teams
+        - doesn’t like that they just lump everything together not in sequential order
+    - prefer to keep them in sequential order
+- thinks it can be used for other services
+    - uses teams because the file size can be bigger than other places
+- see yourself paying for an app like this? how much?
+    - cap around $3-4/month
+    - maybe $4.99/month
+- see yourself using this personally?
+    - probably use it a lot
+    - imessage + messenger caps number and pictures/videos, size, quality is terrible
+    - will probably use it a lot for photos + **videos**
+- useful for uploading multiple files from one link
+    - great if possible
+    - we should be already able to do that? shouldn’t be difficult
+- useful to have password on files? extra layer of security
+    - don’t think so
+    - wouldn’t be bothered if there was extra security
+    - don’t think a lot of the things she sends needs security
+- iOS user

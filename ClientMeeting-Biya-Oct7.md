@@ -1,0 +1,24 @@
+**Notes from meeting w/ Biya on Oct 7:**
+- don’t have share a text, makes sense
+- interface for when you enter a code? direct download?
+- agrees with 2 tiers with account
+- don’t see this going towards work at amazon
+    - security issues, don’t see how that would work
+    - have quip and stuff, don’t see why that’s necessary
+    - hard sell for amazon
+- “more in line with ease of use than security”
+- could you see yourself paying for this?
+    - personally don’t pay for apple cloud, or anything
+    - “eh it’s fine”
+    - add more perks towards personal side
+        - ex: took hi-def pictures with friends, lose quality
+    - if process is quicker and file quality stays the same
+    - additional features
+    - yes, might pay for it, max $5/month
+- perks?
+    - can connect through phone, upload everything, doesn’t take lot of data/battery
+    - add feature that does it automatically, pick a group of people to share it with automatically
+    - has iPhone 12
+        - prefer to use apple for everything, program a lot better with it (close to linux); family side - everyone has apple, likes the experience with it
+- usually uses airdrop, but you have to be in the vicinity for that
+- snapchat way of accessing photos (not stored on phone, but you can see photos from 4 years ago)

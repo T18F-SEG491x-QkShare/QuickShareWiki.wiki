@@ -18,3 +18,8 @@
   - [[Initial Plans for first release, tool setup, etc. | Project-Initial-Overview#initial-plans-for-first-release-tool-setup-etc]]
 - [[MVP Specification | MVP-Specification]]
 - [[Feasibility Analysis | Feasibility-Analysis]]
+- Client Meetings
+  - Biya
+    - [[Oct 7th, 2022 | ClientMeeting-Biya-Oct7]]
+  - Angie
+    - [[Oct 12th, 2022 | ClientMeeting-Angie-Oct12]]
