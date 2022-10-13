@@ -19,3 +19,5 @@ Table of Contents
     - [[Oct 7th, 2022 | ClientMeeting-Biya-Oct7]]
   - Angie
     - [[Oct 12th, 2022 | ClientMeeting-Angie-Oct12]]
+  - Issam
+    - [[Oct 13th, 2022 | ClientMeeting-Issam-Oct13]]
