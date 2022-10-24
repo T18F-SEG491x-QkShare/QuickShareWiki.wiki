@@ -9,6 +9,7 @@
   - [[Sep 25th, 2022 | Sep25-Meeting ]]
   - [[Oct 2nd, 2022 | Oct2-Meeting ]]
   - [[Oct 10th, 2022 | Oct10-Meeting ]]
+  - [[Oct 23rd, 2022 | Oct23-Meeting ]]
 - [[Project Intial Overview | Project-Initial-Overview]]
   - [[Team Members and their Roles | Project-Initial-Overview#team-members-and-their-roles]]
   - [[Objectives | Project-Initial-Overview#objectives]]
@@ -23,3 +24,5 @@
     - [[Oct 7th, 2022 | ClientMeeting-Biya-Oct7]]
   - Angie
     - [[Oct 12th, 2022 | ClientMeeting-Angie-Oct12]]
+  - Issam
+    - [[Oct 13th, 2022 | ClientMeeting-Issam-Oct13]]
