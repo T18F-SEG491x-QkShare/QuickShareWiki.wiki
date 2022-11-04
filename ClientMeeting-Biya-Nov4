@@ -1,0 +1,17 @@
+**Notes from meeting w/ Biya on Nov 4:**
+- first impression
+  - very similar to mocks we have
+  - initially thought retrieve a share is an upload button
+  - clean + simple
+- tried to upload a file
+  - likes preview
+  - have a code
+  - looks like it's same quality
+- things to change
+  - likes preview
+  - if sending to someone else, would have to download it before seeing what it is; great to have a preview before they can download
+  - file name you upload is the same thing as what others can download; wants to make it different
+  - suggest changing filename out right so that the unique names are guaranteed
+- top priority thing to fix
+  - multiple files upload
+  - more manageable, losing the code
