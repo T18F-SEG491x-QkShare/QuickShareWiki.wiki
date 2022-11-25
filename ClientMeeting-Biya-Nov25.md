@@ -1,0 +1,28 @@
+**Notes from meeting w/ Biya on Nov 25:**
+- fix uploading a second time resetting what was originally uploading
+  - thinks by default it should add it to what was originally added
+  - maybe have "create new share" or "reset" and stuff
+- likes sliding preview thing
+- gallery view of images so you can see things in one view
+- have option for mutliple views
+- pad the bottom of the screen so that links don't trigger "menu" on mac
+- message about "code is incorrect" and stuff because she put the link in the text box
+- got to downloading images, split into different files for one image
+- have "download all" button or a selection to see which files you want to download
+- download zip? or triggers series of downloads
+  - probably a zip file if > 3 files
+  - or give option to download as zip or download individually
+- possible to add image to existing code
+  - have to get logins configured to integrate that
+- feedback tab or bubble on bottom
+- add icon or preview on retrieve side
+- overall likes using it on her phone
+- ios app
+  - similar to how website looks now?
+  - thinks it looks better on the phone actually
+  - Thinks dropbox is too large
+  - Remove dropbox for ios app
+  - tabs on bottom: share file, retrieve a share, etc
+  - swipable pages
+  - might be better to put retrieve and and upload buttons on landing page, and it will lead to separate flows
+- "retrieve a share" might not be necessary on the homepage
