@@ -12,6 +12,7 @@
   - [[Oct 23rd, 2022 | Oct23-Meeting ]]
   - [[Nov 6th, 2022 | Nov6-Meeting ]]
   - [[Nov 13th, 2022 | Nov13-Meeting ]]
+  - [[Nov 27th, 2022 | Nov27-meeting ]]
 - [[Project Intial Overview | Project-Initial-Overview]]
   - [[Team Members and their Roles | Project-Initial-Overview#team-members-and-their-roles]]
   - [[Objectives | Project-Initial-Overview#objectives]]
