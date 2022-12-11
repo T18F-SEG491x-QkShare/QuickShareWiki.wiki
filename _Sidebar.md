@@ -31,4 +31,4 @@ Table of Contents
   - Issam
     - [[Oct 13th, 2022 | ClientMeeting-Issam-Oct13]]
 - Git Stats
-  - [Fall 2022 | Git-Stats-Fall-2022]
+  - [[Fall 2022 | Git-Stats-Fall-2022]]
