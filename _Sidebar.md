@@ -30,3 +30,5 @@ Table of Contents
     - [[Nov 23rd, 2022 | ClientMeeting-Angie-Nov23 ]]
   - Issam
     - [[Oct 13th, 2022 | ClientMeeting-Issam-Oct13]]
+- Git Stats
+  - [Fall 2022 | Git-Stats-Fall-2022]
