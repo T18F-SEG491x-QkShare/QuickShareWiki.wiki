@@ -12,6 +12,7 @@
   - Abset, on bus from Montreal
   - Finished frontend for large file uploads
   - Added some more loading indicators to the frontend
+  - Work on creative stuff this week, figure out what to do next
 - Shawn
   - Integrating UIkit w/ frontend, improving frontend for iOS
 
