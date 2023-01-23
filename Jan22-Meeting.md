@@ -10,6 +10,8 @@
   - Deployment will be automated by one script
 - Jack
   - Abset, on bus from Montreal
+  - Finished frontend for large file uploads
+  - Added some more loading indicators to the frontend
 - Shawn
   - Integrating UIkit w/ frontend, improving frontend for iOS
 
