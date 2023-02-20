@@ -13,6 +13,7 @@ Table of Contents
   - [[Jan 22nd, 2023 | Jan22-Meeting ]]
   - [[Jan 29th, 2023 | Jan29-Meeting ]]
   - [[Feb 5th, 2023 | Feb5-Meeting ]]
+  - [[February-19th,-2022]]
 - [[Project Intial Overview | Project-Initial-Overview]]
   - [[Team Members and their Roles | Project-Initial-Overview#team-members-and-their-roles]]
   - [[Objectives | Project-Initial-Overview#objectives]]
