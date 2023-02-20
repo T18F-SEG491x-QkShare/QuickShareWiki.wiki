@@ -17,7 +17,7 @@
   - [[Jan 22nd, 2023 | Jan22-Meeting ]]
   - [[Jan 29th, 2023 | Jan29-Meeting ]]
   - [[Feb 5th, 2023 | Feb5-Meeting ]]
-  - [[February-19th,-2022]]
+  - [[Feb 19th, 2023 | February-19th,-2022]]
 - [[Project Intial Overview | Project-Initial-Overview]]
   - [[Team Members and their Roles | Project-Initial-Overview#team-members-and-their-roles]]
   - [[Objectives | Project-Initial-Overview#objectives]]
@@ -38,6 +38,7 @@
     - [[Nov 2nd, 2022 | ClientMeeting-Angie-Nov2 ]]
     - [[Nov 23rd, 2022 | ClientMeeting-Angie-Nov23 ]]
     - [[Feb 6th, 2023 | ClientMeeting-Angie-Feb6 ]]
+    - [[Feb 20th, 2023 | ClientMeeting-Angie-Feb20 ]]
   - Issam
     - [[Oct 13th, 2022 | ClientMeeting-Issam-Oct13]]
 - Git Stats
