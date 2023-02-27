@@ -1,0 +1,44 @@
+## Feb 26th, 2023
+### Round Table
+- Adam
+  - Driving up to Ottawa; unable to attend
+  - Updates: created a display view for the share link code on file upload for iOS, the app is now demo'able so I will be showing that to Issam on Monday
+- Amine
+  - Catched up on other courses + work; didn't do much
+  - This week: make automation work, make r2 work?
+  - Don't think lambda thing is going to fix r2 problem (s3 permissions w/ lambda); having trouble w/ signed permissions to lambda
+- Carina
+  - Out sick last week, didn't do much over reading week
+  - Addressed PRs
+  - Meeting w/ Angie
+  - This week: address Biya's comments about the file previews + keeping the retrieve share page to one flow (no modal for download); work on slides for presentation on wednesday
+- Jack
+  - meeting with angie
+  - last week: Cleaned up backend response to TA comments in teams, made diagrams of infrastructure
+  - Format frontend
+  - this week, Presentation and start figuring out how to implement paypal subscriptions
+- Shawn
+  - Has CEG midterm next day, cannot attend standup
+
+### Things to do/Important Stuff
+- Client meetings
+  - Issam: Monday @ 8pm
+  - Biya: Fri @ 2:30pm
+  - Angie: next week
+- Presentation on Wed (~10 minutes)
+  - Make [slides](https://docs.google.com/presentation/d/12DMReeQsCx3WKKf2PYqKgqW1C_ZIyFJcCXoEeOT48Oo/edit?usp=sharing) by Tuesday afternoon
+    - educational talk
+    - requirements/overview general, why
+    - architecture, why, show diagrams
+    - qa, some kind of chart would be good
+        - chart showing the test cases we have, passing/failing
+        - chart showing the issues we have outstanding/resolved/in progress
+        - code inspections?
+    - lessons learned/war stories
+  - Practice on Wed @ 9am, MRT
+  - Sample videos from last sem
+    - https://uottawa.brightspace.com/d2l/le/content/320240/viewContent/4869408/View
+    - https://uottawa.brightspace.com/d2l/le/content/320240/viewContent/4880742/View
+    - https://uottawa.brightspace.com/d2l/le/content/320240/viewContent/4887675/View
+- Address TA's comments on repos
+  - ![](2023-02-26-19-30-36.png)
