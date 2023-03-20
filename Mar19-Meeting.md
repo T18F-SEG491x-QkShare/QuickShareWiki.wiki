@@ -1,7 +1,11 @@
 ## Mar 19th, 2023
 ### Round Table
 - Adam
-  - Not present
+  - Unavailable
+  - Obtained an iOS developers license, created app profile in App Store Connect.
+  - Created XCode Cloud build CI/CD process, uploaded deployment artifacts.
+  - Created TestFlight testing team and setup auto download-link email on build.
+  - Fixed UI elements and icon set for different iOS devices.
 - Amine
   - Unable to join
   - Will finish up R2 code + work on middleware unit tests
