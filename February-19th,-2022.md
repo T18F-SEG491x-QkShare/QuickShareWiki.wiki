@@ -12,4 +12,8 @@ Jack:
 
 Carina: Sick
 
-Adam + Shawn: Unknown
+Adam: Missed meeting (written update)
+- Implemented iOS app upload/download functionality with direct download from AWS S3
+- Scheduled meeting times with Issam
+
+Shawn: Unknown
