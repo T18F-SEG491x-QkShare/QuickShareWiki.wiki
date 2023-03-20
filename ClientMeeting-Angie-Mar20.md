@@ -1,0 +1,11 @@
+**Notes from meeting w/ Angie on Mar 20:**
+- iOS app
+  - add loading indicator when uploading files
+  - remove all files is greyed out
+  - share through photos app / have access to photos app through app
+  - add download all button
+- webapp
+  - error uploading files
+    - continuously shows loading or smtg
+  - rename files after upload
+  - maybe have label for code
