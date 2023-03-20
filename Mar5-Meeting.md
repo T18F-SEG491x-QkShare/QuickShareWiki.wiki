@@ -12,7 +12,12 @@
   - Looking at paypal stuff, 
   - Try to get it done this week, probably won't get it done but I'll try. 
 
-Adam + Shawn: didn't attend, updates unknown
+- Adam: Missed meeting (written update)
+  - Updated the iOS app structure to better fit MVVM (descriptive names).
+  - Updated home/upload/download tab UI, still need to add comments for documentation.
+  - Was busy with midterms, will look into iOS app store deployment/licence.
+
+Shawn: didn't attend, updates unknown
 
 
 ### Things to do/Important Stuff
