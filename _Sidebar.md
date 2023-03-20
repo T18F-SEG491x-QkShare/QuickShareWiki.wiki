@@ -41,6 +41,6 @@ Table of Contents
     - [[Feb 20th, 2023 | ClientMeeting-Angie-Feb20 ]]
   - Issam
     - [[Oct 13th, 2022 | ClientMeeting-Issam-Oct13]]
-    - [[Feb 27th, 2022 | ClientMeeting-Issam-Feb27]]
+    - [[Feb 27th, 2023 | ClientMeeting-Issam-Feb27]]
 - Git Stats
   - [[Fall 2022 | Git-Stats-Fall-2022]]
