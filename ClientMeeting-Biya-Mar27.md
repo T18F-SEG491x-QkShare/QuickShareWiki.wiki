@@ -1,0 +1,18 @@
+**Notes from meeting w/ Biya on Mar 27th:**
+- iOS app
+  - looks more usable than webapp, really clean
+  - 1 regression: when you upload the file on the mobile app, doesn't show preview
+    - something looking to implement
+  - myshares isn't implemented yet (uploading doesn't associate with user yet)
+  - preview feature vs myshares feature
+  - integration w/ photos app
+  - **top priority: integration w/ photos app**
+- webapp
+  - new myshares feature
+  - file size should have a unit
+  - feature to edit file names?
+    - simple is better, no need to edit file names
+  - add notes to a share/small description for a share
+    - sounds more useful
+  - feedback on myshares page
+    - editing the code name
