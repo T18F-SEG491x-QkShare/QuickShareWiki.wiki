@@ -1,0 +1,13 @@
+**Notes from meeting w/ Angie on Apr 6:**
+- iOS app progress
+  - can share files from photo app or files app
+  - loading indicator shows up when uploading files
+  - login feature, can see myshares after pressing refresh
+    - will have date + information added later
+  - will app run on older iOS versions
+    - need iOS 14?
+  - app looks great
+  - file preview almost working (small bug present that's not showing initially)
+- webapp
+  - have payments in testing, not fully working right now (still wip)
+- final presentation on thursday at 9am
