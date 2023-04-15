@@ -2,7 +2,7 @@
 
 ---
 
-## Table of Contents
+Table of Contents
 - [[Home]]
 - [[Meeting Minutes | Meeting-Minutes]]
   - [[Sep 14th, 2022 | Sep14-Meeting ]]
@@ -47,8 +47,11 @@
     - [[Feb 6th, 2023 | ClientMeeting-Angie-Feb6 ]]
     - [[Feb 20th, 2023 | ClientMeeting-Angie-Feb20 ]]
     - [[Mar 20th, 2023 | ClientMeeting-Angie-Mar20 ]]
-    - [[Apr 6th, 2023 | ClientMeeting-Angie-Apr6]]]
+    - [[Apr 6th, 2023 | ClientMeeting-Angie-Apr6 ]]
   - Issam
     - [[Oct 13th, 2022 | ClientMeeting-Issam-Oct13]]
+    - [[Feb 27th, 2023 | ClientMeeting-Issam-Feb27]]
 - Git Stats
   - [[Fall 2022 | Git-Stats-Fall-2022]]
+  - [[Winter 2023 | Winter-2023-Git-Stats]]
+  - [[Overall 2022 -2023 | Git-Stats-Overall]]
